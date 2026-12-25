@@ -1,0 +1,49 @@
+{
+  "name": "the-divine-legacy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "THE DIVINE LEGACY: QUEST FOR THE ANCIENT WEAPON — Cross-Platform 3D Mythological Adventure, Puzzle, Trap Survival & Cooperative Multiplayer Game",
+  "scripts": {
+    "dev": "node Source/Scripts/Dev/start-dev.mjs",
+    "dev:server": "tsx watch Source/Backend/index.ts",
+    "dev:client": "vite --port 5173",
+    "build": "npm run build:server && npm run build:client",
+    "build:server": "tsc -p tsconfig.server.json",
+    "build:client": "vite build",
+    "start": "node Generated/BackendBuild/Backend/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "validate:structure": "node Source/Tools/Validators/validate-structure.mjs",
+    "clean:generated": "node Source/Scripts/Dev/clean-generated.mjs",
+    "db:backup": "node Source/Scripts/Database/backup-db.mjs",
+    "release:windows": "node Source/Scripts/Build/release-pipeline.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "lucide-react": "^0.469.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.172.0",
+    "ws": "^8.18.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.172.0",
+    "@types/ws": "^8.5.14",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.7",
+    "vitest": "^3.0.4"
+  }
+}

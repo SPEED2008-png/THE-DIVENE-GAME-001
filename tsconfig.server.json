@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "lib": ["ES2022"],
+    "outDir": "Generated/BackendBuild",
+    "rootDir": "Source",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "sourceMap": true
+  },
+  "include": [
+    "Source/Backend/**/*.ts",
+    "Source/Multiplayer/**/*.ts",
+    "Source/Database/**/*.ts",
+    "Source/Communication/**/*.ts",
+    "Source/Shared/**/*.ts",
+    "Source/Security/**/*.ts",
+    "Source/Analytics/**/*.ts",
+    "Source/Plugins/**/*.ts",
+    "Source/Configuration/**/*.ts"
+  ],
+  "exclude": ["Source/Tests", "Source/Frontend", "Source/GameClient"]
+}

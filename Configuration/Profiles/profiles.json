@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0.0",
+  "profiles": {
+    "development": {
+      "serverPort": 4000,
+      "clientPort": 5173,
+      "databasePath": "Generated/DatabaseGenerated/divine_legacy_dev.sqlite",
+      "sessionTtlHours": 72,
+      "rateLimitMultiplier": 1.0,
+      "featureFlags": {
+        "aiAssistantEnabled": true,
+        "teamVoiceSignaling": true,
+        "multilingualChatTranslation": true
+      }
+    },
+    "testing": {
+      "serverPort": 0,
+      "databasePath": ":memory:",
+      "sessionTtlHours": 24,
+      "rateLimitMultiplier": 5.0,
+      "featureFlags": {
+        "aiAssistantEnabled": true,
+        "teamVoiceSignaling": true,
+        "multilingualChatTranslation": true
+      }
+    },
+    "staging": {
+      "serverPort": 4000,
+      "databasePath": "Generated/DatabaseGenerated/divine_legacy_staging.sqlite",
+      "sessionTtlHours": 48,
+      "rateLimitMultiplier": 1.0,
+      "featureFlags": {
+        "aiAssistantEnabled": true,
+        "teamVoiceSignaling": true,
+        "multilingualChatTranslation": true
+      }
+    },
+    "production": {
+      "serverPort": 4000,
+      "databasePath": "Generated/DatabaseGenerated/divine_legacy_prod.sqlite",
+      "sessionTtlHours": 24,
+      "rateLimitMultiplier": 0.8,
+      "requireStrongSessionSecret": true,
+      "featureFlags": {
+        "aiAssistantEnabled": true,
+        "teamVoiceSignaling": true,
+        "multilingualChatTranslation": true
+      }
+    }
+  }
+}
